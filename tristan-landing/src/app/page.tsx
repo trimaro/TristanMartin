@@ -98,6 +98,13 @@ export default function Home() {
               />
 
               <PillButton
+                href="https://runmore.run"
+                title="Runmore.run"
+                subtitle="Race Training"
+                logoSrc="/rm-logo.png"
+              />
+
+              <PillButton
                 href="https://instagram.com/_tristan.martin_"
                 title="Instagram"
                 subtitle="Photography & Life"
