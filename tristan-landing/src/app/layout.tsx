@@ -4,7 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Tristan Martin",
-  description: "Creative operations specialist and analog photographer based in Canada.",
+  description: "Creative operations builder and analog photographer based in Canada. Currently building new tools for the AE industry.",
 };
 
 export default function RootLayout({
